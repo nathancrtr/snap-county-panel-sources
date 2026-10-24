@@ -1,0 +1,1258 @@
+{
+  "id" : "dq6j-8u8z",
+  "name" : "Supplemental Nutrition Assistance Program (SNAP) Caseloads and Expenditures: Beginning 2002",
+  "assetType" : "dataset",
+  "attribution" : "New York State Office of Temporary and Disability Assistance",
+  "attributionLink" : "http://otda.ny.gov/resources/caseload/",
+  "averageRating" : 0,
+  "category" : "Human Services",
+  "createdAt" : 1362088602,
+  "description" : "These data are monthly listings of households, recipients and expenditures for the Supplemental Nutrition Assistance Program.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 7679,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39718530,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1687977868,
+  "publicationGroup" : 705887,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1790690693,
+  "rowsUpdatedBy" : "xzik-pf59",
+  "tableId" : 19194052,
+  "totalTimesRated" : 0,
+  "viewCount" : 21000,
+  "viewLastModified" : 1790690692,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1561672997,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5595359,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1561672997,
+    "targetAudience" : "public",
+    "workflowId" : 2254,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "xzik-pf59",
+      "displayName" : "NY Open Data"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 577436157,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "Year data pertains to",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242307,
+    "width" : 107,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2002",
+        "count" : "696"
+      }, {
+        "item" : "2003",
+        "count" : "696"
+      }, {
+        "item" : "2004",
+        "count" : "696"
+      }, {
+        "item" : "2005",
+        "count" : "696"
+      }, {
+        "item" : "2006",
+        "count" : "696"
+      }, {
+        "item" : "2007",
+        "count" : "696"
+      }, {
+        "item" : "2008",
+        "count" : "696"
+      }, {
+        "item" : "2009",
+        "count" : "696"
+      }, {
+        "item" : "2010",
+        "count" : "696"
+      }, {
+        "item" : "2011",
+        "count" : "696"
+      }, {
+        "item" : "2012",
+        "count" : "696"
+      }, {
+        "item" : "2013",
+        "count" : "696"
+      }, {
+        "item" : "2014",
+        "count" : "696"
+      }, {
+        "item" : "2015",
+        "count" : "696"
+      }, {
+        "item" : "2016",
+        "count" : "696"
+      }, {
+        "item" : "2017",
+        "count" : "696"
+      }, {
+        "item" : "2018",
+        "count" : "696"
+      }, {
+        "item" : "2019",
+        "count" : "696"
+      }, {
+        "item" : "2020",
+        "count" : "696"
+      }, {
+        "item" : "2021",
+        "count" : "696"
+      } ],
+      "smallest" : "2002",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577436158,
+    "name" : "Month",
+    "dataTypeName" : "text",
+    "description" : "Month data pertains to. Caseloads are reported on a monthly basis. Day is always the first day of the reference month. The first available month is January 2002.",
+    "fieldName" : "month",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8245624,
+    "width" : 128,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "September",
+      "null" : "0",
+      "top" : [ {
+        "item" : "April",
+        "count" : "1450"
+      }, {
+        "item" : "January",
+        "count" : "1450"
+      }, {
+        "item" : "July",
+        "count" : "1450"
+      }, {
+        "item" : "June",
+        "count" : "1450"
+      }, {
+        "item" : "March",
+        "count" : "1450"
+      }, {
+        "item" : "May",
+        "count" : "1450"
+      }, {
+        "item" : "February",
+        "count" : "1450"
+      }, {
+        "item" : "August",
+        "count" : "1392"
+      }, {
+        "item" : "December",
+        "count" : "1392"
+      }, {
+        "item" : "November",
+        "count" : "1392"
+      }, {
+        "item" : "October",
+        "count" : "1392"
+      }, {
+        "item" : "September",
+        "count" : "1392"
+      } ],
+      "smallest" : "April",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : { }
+  }, {
+    "id" : 577436159,
+    "name" : "Month Code",
+    "dataTypeName" : "text",
+    "description" : "Number of month. January = 1, December = 12.",
+    "fieldName" : "month_code",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147082098,
+    "width" : 153,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "9",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "1450"
+      }, {
+        "item" : "3",
+        "count" : "1450"
+      }, {
+        "item" : "4",
+        "count" : "1450"
+      }, {
+        "item" : "5",
+        "count" : "1450"
+      }, {
+        "item" : "6",
+        "count" : "1450"
+      }, {
+        "item" : "7",
+        "count" : "1450"
+      }, {
+        "item" : "2",
+        "count" : "1450"
+      }, {
+        "item" : "10",
+        "count" : "1392"
+      }, {
+        "item" : "11",
+        "count" : "1392"
+      }, {
+        "item" : "12",
+        "count" : "1392"
+      }, {
+        "item" : "8",
+        "count" : "1392"
+      }, {
+        "item" : "9",
+        "count" : "1392"
+      } ],
+      "smallest" : "1",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577436160,
+    "name" : "District Code",
+    "dataTypeName" : "text",
+    "description" : "Number designating each of the State’s Local Social Services Districts. For the non-New York City counties, the numbers refer to the alphabetical order of the district name (e.g., Albany=01, Yates = 57).  New York City = 66.  NYS Totals = 99.",
+    "fieldName" : "district_code",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8245625,
+    "width" : 162,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "9",
+      "null" : "0",
+      "top" : [ {
+        "item" : "28",
+        "count" : "295"
+      }, {
+        "item" : "26",
+        "count" : "295"
+      }, {
+        "item" : "23",
+        "count" : "295"
+      }, {
+        "item" : "27",
+        "count" : "295"
+      }, {
+        "item" : "24",
+        "count" : "295"
+      }, {
+        "item" : "25",
+        "count" : "295"
+      }, {
+        "item" : "21",
+        "count" : "295"
+      }, {
+        "item" : "20",
+        "count" : "295"
+      }, {
+        "item" : "22",
+        "count" : "295"
+      }, {
+        "item" : "10",
+        "count" : "295"
+      }, {
+        "item" : "11",
+        "count" : "295"
+      }, {
+        "item" : "12",
+        "count" : "295"
+      }, {
+        "item" : "13",
+        "count" : "295"
+      }, {
+        "item" : "14",
+        "count" : "295"
+      }, {
+        "item" : "15",
+        "count" : "295"
+      }, {
+        "item" : "16",
+        "count" : "295"
+      }, {
+        "item" : "17",
+        "count" : "295"
+      }, {
+        "item" : "18",
+        "count" : "295"
+      }, {
+        "item" : "19",
+        "count" : "295"
+      }, {
+        "item" : "29",
+        "count" : "295"
+      } ],
+      "smallest" : "01",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "align" : "center"
+    }
+  }, {
+    "id" : 577436161,
+    "name" : "District",
+    "dataTypeName" : "text",
+    "description" : "Text name of each social services district\n and New York State.",
+    "fieldName" : "district",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8245626,
+    "width" : 127,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "Yates",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Allegany",
+        "count" : "295"
+      }, {
+        "item" : "Broome",
+        "count" : "295"
+      }, {
+        "item" : "Cattaraugus",
+        "count" : "295"
+      }, {
+        "item" : "Cayuga",
+        "count" : "295"
+      }, {
+        "item" : "Chautauqua",
+        "count" : "295"
+      }, {
+        "item" : "Chemung",
+        "count" : "295"
+      }, {
+        "item" : "Chenango",
+        "count" : "295"
+      }, {
+        "item" : "Clinton",
+        "count" : "295"
+      }, {
+        "item" : "Columbia",
+        "count" : "295"
+      }, {
+        "item" : "Cortland",
+        "count" : "295"
+      }, {
+        "item" : "Delaware",
+        "count" : "295"
+      }, {
+        "item" : "Dutchess",
+        "count" : "295"
+      }, {
+        "item" : "Erie",
+        "count" : "295"
+      }, {
+        "item" : "Essex",
+        "count" : "295"
+      }, {
+        "item" : "Franklin",
+        "count" : "295"
+      }, {
+        "item" : "Fulton",
+        "count" : "295"
+      }, {
+        "item" : "Genesee",
+        "count" : "295"
+      }, {
+        "item" : "Greene",
+        "count" : "295"
+      }, {
+        "item" : "Hamilton",
+        "count" : "295"
+      }, {
+        "item" : "Albany",
+        "count" : "295"
+      } ],
+      "smallest" : "Albany",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 577436162,
+    "name" : "Total SNAP Households",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental Nutrition Assistance Program Total Households.",
+    "fieldName" : "total_snap_households",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242311,
+    "width" : 236,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "1083793",
+      "null" : "0",
+      "top" : [ {
+        "item" : "201",
+        "count" : "11"
+      }, {
+        "item" : "1953",
+        "count" : "9"
+      }, {
+        "item" : "1681",
+        "count" : "9"
+      }, {
+        "item" : "1510",
+        "count" : "9"
+      }, {
+        "item" : "172",
+        "count" : "9"
+      }, {
+        "item" : "1445",
+        "count" : "9"
+      }, {
+        "item" : "1866",
+        "count" : "9"
+      }, {
+        "item" : "2807",
+        "count" : "8"
+      }, {
+        "item" : "3058",
+        "count" : "8"
+      }, {
+        "item" : "1817",
+        "count" : "8"
+      }, {
+        "item" : "1312",
+        "count" : "8"
+      }, {
+        "item" : "1734",
+        "count" : "8"
+      }, {
+        "item" : "1965",
+        "count" : "8"
+      }, {
+        "item" : "2154",
+        "count" : "8"
+      }, {
+        "item" : "1603",
+        "count" : "8"
+      }, {
+        "item" : "176",
+        "count" : "8"
+      }, {
+        "item" : "1167",
+        "count" : "8"
+      }, {
+        "item" : "188",
+        "count" : "8"
+      }, {
+        "item" : "1898",
+        "count" : "8"
+      }, {
+        "item" : "3122",
+        "count" : "8"
+      } ],
+      "smallest" : "160",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436163,
+    "name" : "Total SNAP Persons",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\n Nutrition Assistance\n Program Total Persons.",
+    "fieldName" : "total_snap_persons",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242314,
+    "width" : 206,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "1898028",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5415",
+        "count" : "7"
+      }, {
+        "item" : "6134",
+        "count" : "6"
+      }, {
+        "item" : "3718",
+        "count" : "6"
+      }, {
+        "item" : "5601",
+        "count" : "6"
+      }, {
+        "item" : "5857",
+        "count" : "6"
+      }, {
+        "item" : "5967",
+        "count" : "6"
+      }, {
+        "item" : "4628",
+        "count" : "6"
+      }, {
+        "item" : "4524",
+        "count" : "6"
+      }, {
+        "item" : "5172",
+        "count" : "6"
+      }, {
+        "item" : "5671",
+        "count" : "6"
+      }, {
+        "item" : "3267",
+        "count" : "6"
+      }, {
+        "item" : "245",
+        "count" : "6"
+      }, {
+        "item" : "3336",
+        "count" : "6"
+      }, {
+        "item" : "5887",
+        "count" : "6"
+      }, {
+        "item" : "2059",
+        "count" : "6"
+      }, {
+        "item" : "2077",
+        "count" : "6"
+      }, {
+        "item" : "250",
+        "count" : "6"
+      }, {
+        "item" : "321",
+        "count" : "6"
+      }, {
+        "item" : "252",
+        "count" : "6"
+      }, {
+        "item" : "6250",
+        "count" : "6"
+      } ],
+      "smallest" : "228",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436164,
+    "name" : "Total SNAP Benefits",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\n Nutrition Assistance Program Total Benefits.",
+    "fieldName" : "total_snap_benefits",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242305,
+    "width" : 206,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "541824209",
+      "null" : "0",
+      "top" : [ {
+        "item" : "399452",
+        "count" : "2"
+      }, {
+        "item" : "514526",
+        "count" : "2"
+      }, {
+        "item" : "331697",
+        "count" : "2"
+      }, {
+        "item" : "384718",
+        "count" : "2"
+      }, {
+        "item" : "418470",
+        "count" : "2"
+      }, {
+        "item" : "482553",
+        "count" : "2"
+      }, {
+        "item" : "169014",
+        "count" : "2"
+      }, {
+        "item" : "311247",
+        "count" : "2"
+      }, {
+        "item" : "367327",
+        "count" : "2"
+      }, {
+        "item" : "377841",
+        "count" : "2"
+      }, {
+        "item" : "407501",
+        "count" : "2"
+      }, {
+        "item" : "414505",
+        "count" : "2"
+      }, {
+        "item" : "419237",
+        "count" : "2"
+      }, {
+        "item" : "450470",
+        "count" : "2"
+      }, {
+        "item" : "17712",
+        "count" : "2"
+      }, {
+        "item" : "58586",
+        "count" : "2"
+      }, {
+        "item" : "193194",
+        "count" : "2"
+      }, {
+        "item" : "254962",
+        "count" : "2"
+      }, {
+        "item" : "360780",
+        "count" : "2"
+      }, {
+        "item" : "551938",
+        "count" : "2"
+      } ],
+      "smallest" : "11098",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "currencyStyle" : "USD",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436165,
+    "name" : "Temporary Assistance SNAP Households",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\n Nutrition Assistance\nProgram, Temporary \nAssistance Households.",
+    "fieldName" : "temporary_assistance_snap_households",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242313,
+    "width" : 337,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "532820",
+      "null" : "0",
+      "top" : [ {
+        "item" : "28",
+        "count" : "22"
+      }, {
+        "item" : "1017",
+        "count" : "20"
+      }, {
+        "item" : "27",
+        "count" : "20"
+      }, {
+        "item" : "1009",
+        "count" : "19"
+      }, {
+        "item" : "1027",
+        "count" : "19"
+      }, {
+        "item" : "909",
+        "count" : "18"
+      }, {
+        "item" : "978",
+        "count" : "17"
+      }, {
+        "item" : "1014",
+        "count" : "17"
+      }, {
+        "item" : "930",
+        "count" : "17"
+      }, {
+        "item" : "1023",
+        "count" : "17"
+      }, {
+        "item" : "472",
+        "count" : "16"
+      }, {
+        "item" : "713",
+        "count" : "16"
+      }, {
+        "item" : "1003",
+        "count" : "16"
+      }, {
+        "item" : "947",
+        "count" : "16"
+      }, {
+        "item" : "325",
+        "count" : "16"
+      }, {
+        "item" : "892",
+        "count" : "16"
+      }, {
+        "item" : "953",
+        "count" : "15"
+      }, {
+        "item" : "702",
+        "count" : "15"
+      }, {
+        "item" : "906",
+        "count" : "15"
+      }, {
+        "item" : "898",
+        "count" : "15"
+      } ],
+      "smallest" : "24",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436166,
+    "name" : "Temporary Assistance SNAP Persons",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\nNutrition Assistance Program, Temporary \nAssistance Persons.",
+    "fieldName" : "temporary_assistance_snap_persons",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242310,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "822177",
+      "null" : "0",
+      "top" : [ {
+        "item" : "52",
+        "count" : "17"
+      }, {
+        "item" : "1219",
+        "count" : "16"
+      }, {
+        "item" : "411",
+        "count" : "15"
+      }, {
+        "item" : "371",
+        "count" : "14"
+      }, {
+        "item" : "1263",
+        "count" : "14"
+      }, {
+        "item" : "40",
+        "count" : "14"
+      }, {
+        "item" : "523",
+        "count" : "14"
+      }, {
+        "item" : "483",
+        "count" : "14"
+      }, {
+        "item" : "502",
+        "count" : "14"
+      }, {
+        "item" : "1211",
+        "count" : "14"
+      }, {
+        "item" : "511",
+        "count" : "13"
+      }, {
+        "item" : "49",
+        "count" : "13"
+      }, {
+        "item" : "493",
+        "count" : "13"
+      }, {
+        "item" : "1204",
+        "count" : "13"
+      }, {
+        "item" : "557",
+        "count" : "13"
+      }, {
+        "item" : "569",
+        "count" : "13"
+      }, {
+        "item" : "527",
+        "count" : "13"
+      }, {
+        "item" : "46",
+        "count" : "13"
+      }, {
+        "item" : "1069",
+        "count" : "13"
+      }, {
+        "item" : "432",
+        "count" : "12"
+      } ],
+      "smallest" : "26",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436167,
+    "name" : "Temporary Assistance SNAP Benefits",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\nNutrition Assistance Program, Temporary\nAssistance Benefits.\n",
+    "fieldName" : "temporary_assistance_snap_benefits",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242306,
+    "width" : 312,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "222705868",
+      "null" : "0",
+      "top" : [ {
+        "item" : "234021",
+        "count" : "3"
+      }, {
+        "item" : "64853",
+        "count" : "2"
+      }, {
+        "item" : "3178",
+        "count" : "2"
+      }, {
+        "item" : "39630",
+        "count" : "2"
+      }, {
+        "item" : "42357",
+        "count" : "2"
+      }, {
+        "item" : "62501",
+        "count" : "2"
+      }, {
+        "item" : "11270",
+        "count" : "2"
+      }, {
+        "item" : "14462",
+        "count" : "2"
+      }, {
+        "item" : "37216",
+        "count" : "2"
+      }, {
+        "item" : "37823",
+        "count" : "2"
+      }, {
+        "item" : "40555",
+        "count" : "2"
+      }, {
+        "item" : "42168",
+        "count" : "2"
+      }, {
+        "item" : "47868",
+        "count" : "2"
+      }, {
+        "item" : "54938",
+        "count" : "2"
+      }, {
+        "item" : "29928",
+        "count" : "2"
+      }, {
+        "item" : "10100",
+        "count" : "2"
+      }, {
+        "item" : "11380",
+        "count" : "2"
+      }, {
+        "item" : "11986",
+        "count" : "2"
+      }, {
+        "item" : "33095",
+        "count" : "2"
+      }, {
+        "item" : "39912",
+        "count" : "2"
+      } ],
+      "smallest" : "1671",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "currencyStyle" : "USD",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436168,
+    "name" : "Non-Temporary Assistance SNAP Households",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\nNutrition Assistance\nProgram, Non‐Temporary Assistance Households.",
+    "fieldName" : "non_temporary_assistance_snap_households",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242308,
+    "width" : 374,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "610642",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1326",
+        "count" : "14"
+      }, {
+        "item" : "145",
+        "count" : "14"
+      }, {
+        "item" : "142",
+        "count" : "14"
+      }, {
+        "item" : "140",
+        "count" : "12"
+      }, {
+        "item" : "1300",
+        "count" : "12"
+      }, {
+        "item" : "965",
+        "count" : "11"
+      }, {
+        "item" : "2107",
+        "count" : "11"
+      }, {
+        "item" : "1332",
+        "count" : "11"
+      }, {
+        "item" : "695",
+        "count" : "11"
+      }, {
+        "item" : "1325",
+        "count" : "11"
+      }, {
+        "item" : "3910",
+        "count" : "10"
+      }, {
+        "item" : "1485",
+        "count" : "10"
+      }, {
+        "item" : "685",
+        "count" : "10"
+      }, {
+        "item" : "1131",
+        "count" : "10"
+      }, {
+        "item" : "2054",
+        "count" : "10"
+      }, {
+        "item" : "674",
+        "count" : "9"
+      }, {
+        "item" : "1215",
+        "count" : "9"
+      }, {
+        "item" : "154",
+        "count" : "9"
+      }, {
+        "item" : "876",
+        "count" : "9"
+      }, {
+        "item" : "1180",
+        "count" : "9"
+      } ],
+      "smallest" : "124",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436169,
+    "name" : "Non-Temporary Assistance SNAP Persons",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\nNutrition Assistance Program, Non-Temporary Assistance Persons.",
+    "fieldName" : "non_temporary_assistance_snap_persons",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242312,
+    "width" : 341,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "1218500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3010",
+        "count" : "9"
+      }, {
+        "item" : "4405",
+        "count" : "9"
+      }, {
+        "item" : "4176",
+        "count" : "8"
+      }, {
+        "item" : "5431",
+        "count" : "8"
+      }, {
+        "item" : "4541",
+        "count" : "8"
+      }, {
+        "item" : "5003",
+        "count" : "8"
+      }, {
+        "item" : "2622",
+        "count" : "7"
+      }, {
+        "item" : "4104",
+        "count" : "7"
+      }, {
+        "item" : "5139",
+        "count" : "7"
+      }, {
+        "item" : "4902",
+        "count" : "7"
+      }, {
+        "item" : "4416",
+        "count" : "7"
+      }, {
+        "item" : "4337",
+        "count" : "7"
+      }, {
+        "item" : "4585",
+        "count" : "7"
+      }, {
+        "item" : "5685",
+        "count" : "7"
+      }, {
+        "item" : "3153",
+        "count" : "6"
+      }, {
+        "item" : "3075",
+        "count" : "6"
+      }, {
+        "item" : "3175",
+        "count" : "6"
+      }, {
+        "item" : "2527",
+        "count" : "6"
+      }, {
+        "item" : "4068",
+        "count" : "6"
+      }, {
+        "item" : "206",
+        "count" : "6"
+      } ],
+      "smallest" : "192",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 577436170,
+    "name" : "Non-Temporary Assistance SNAP Benefits",
+    "dataTypeName" : "number",
+    "description" : "Table 16 Supplemental\nNutrition Assistance Program, Non-Temporary\nAssistance Benefits.",
+    "fieldName" : "non_temporary_assistance_snap_benefits",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147242309,
+    "width" : 336,
+    "cachedContents" : {
+      "non_null" : "17110",
+      "largest" : "320577306",
+      "null" : "0",
+      "top" : [ {
+        "item" : "217887",
+        "count" : "2"
+      }, {
+        "item" : "254427",
+        "count" : "2"
+      }, {
+        "item" : "161095",
+        "count" : "2"
+      }, {
+        "item" : "211286",
+        "count" : "2"
+      }, {
+        "item" : "246859",
+        "count" : "2"
+      }, {
+        "item" : "250873",
+        "count" : "2"
+      }, {
+        "item" : "125259",
+        "count" : "2"
+      }, {
+        "item" : "150826",
+        "count" : "2"
+      }, {
+        "item" : "180247",
+        "count" : "2"
+      }, {
+        "item" : "202330",
+        "count" : "2"
+      }, {
+        "item" : "233246",
+        "count" : "2"
+      }, {
+        "item" : "10052",
+        "count" : "2"
+      }, {
+        "item" : "248719",
+        "count" : "2"
+      }, {
+        "item" : "250083",
+        "count" : "2"
+      }, {
+        "item" : "90336",
+        "count" : "2"
+      }, {
+        "item" : "106909",
+        "count" : "2"
+      }, {
+        "item" : "127249",
+        "count" : "2"
+      }, {
+        "item" : "140179",
+        "count" : "2"
+      }, {
+        "item" : "179775",
+        "count" : "2"
+      }, {
+        "item" : "258621",
+        "count" : "2"
+      } ],
+      "smallest" : "8905",
+      "count" : "17110",
+      "cardinality" : "17110"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "currencyStyle" : "USD",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "attachments" : [ {
+      "filename" : "NYSOTDA_SNAPCaseload_Overview.pdf",
+      "assetId" : "f130e619-da7e-49b7-8061-f788e65dc452",
+      "name" : "NYSOTDA_SNAPCaseload_Overview.pdf"
+    }, {
+      "filename" : "NYSOTDA_SNAPCaseload_DataFileLayout.pdf",
+      "assetId" : "02ec3455-2b55-4e95-823d-b3edf806d605",
+      "name" : "NYSOTDA_SNAPCaseload_DataFileLayout.pdf"
+    }, {
+      "filename" : "NYSOTDA_SNAPCaseload_Research_Benefits.pdf",
+      "assetId" : "449da2ea-a6cf-40bb-88f4-06a742d00b82",
+      "name" : "NYSOTDA_SNAPCaseload_Research_Benefits.pdf"
+    } ],
+    "custom_fields" : {
+      "Dataset Summary" : {
+        "Posting Frequency" : "Monthly",
+        "Organization" : "Bureau of Data Management and Analysis",
+        "Contact Information" : "britany.orlebeke@otda.ny.gov",
+        "Time Period" : "January 2002 to Present",
+        "Coverage" : "Statewide",
+        "Granularity" : "Local Social Services District (New York City and the remaining 57 counties) and New York State, by month.",
+        "Dataset Owner" : "Bureau of Data Management and Analysis"
+      },
+      "Local Data" : {
+        "County_Column" : "district",
+        "County Filter" : "Yes"
+      },
+      "Notes" : {
+        "Notes" : "Data in this file contains historical data for the SNAP table (Table 16) in OTDA’s monthly caseload statistics."
+      },
+      "Dataset Information" : {
+        "Agency" : "Temporary and Disability Assistance, Office of"
+      }
+    },
+    "rowIdentifier" : 577436171,
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "xzik-pf59",
+    "displayName" : "NY Open Data",
+    "profileImageUrlLarge" : "/api/users/xzik-pf59/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/xzik-pf59/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/xzik-pf59/profile_images/TINY",
+    "screenName" : "NY Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "xzik-pf59",
+    "displayName" : "NY Open Data",
+    "profileImageUrlLarge" : "/api/users/xzik-pf59/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/xzik-pf59/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/xzik-pf59/profile_images/TINY",
+    "screenName" : "NY Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "welfare", "food stamps", "supplemental nutrition assistance program", "public assistance" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
