@@ -1,0 +1,3 @@
+# The BLS LAUS file is logged with its hash and not stored (337 MB a vintage); `snap-panel fetch laus` fetches it again.
+bls_laus_county/**/la.data.*
+.DS_Store
