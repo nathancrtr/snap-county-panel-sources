@@ -147,7 +147,7 @@ about reuse; it is not permission.
 | `bls_laus_county` | 5 | [Copyright](https://www.bls.gov/opub/copyright-information.htm) | "everything that we publish … is in the public domain"; asks that BLS be cited. |
 | `az` | 45 | [Policies](https://des.az.gov/website-policies-disclaimers-and-privacy), from the Wayback Machine | "© Copyright 2026 DES" and a disclaimer. None found. |
 | `ca` | 28 | [Conditions of use](https://www.cdss.ca.gov/conditions-of-use) | "unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law." |
-| `co` | 10 | [General notices](https://www.colorado.gov/general-notices) | Not reached: it refuses us and the Wayback Machine. |
+| `co` | 10 | [General notices](https://www.colorado.gov/general-notices) and [legal notices](https://www.colorado.gov/legal-notices) | A privacy policy and a copyright-claim procedure. None found on reuse. |
 | `fl` | 3 | [myflfamilies.com](https://www.myflfamilies.com/) | None found. |
 | `id` | 4 | [Privacy policy](https://idaho.gov/privacy-policy/) | None found. |
 | `il` | 154 | [Privacy](https://www.dhs.state.il.us/page.aspx?item=31379) | None found. |
