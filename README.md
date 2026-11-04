@@ -145,8 +145,9 @@ applications. Every other North Carolina file here is as served.
 
 ### By source
 
-Checked 2026-11-03. "None found" means the pages named carry no statement
-about reuse; it is not permission.
+Checked 2026-11-03, live where the site answers us, else from the Wayback
+Machine or a copy saved by hand in a browser. "None found" means the pages
+named carry no statement about reuse; it is not permission.
 
 | Directory | Files | Page checked | What it says |
 |---|---|---|---|
@@ -164,14 +165,14 @@ about reuse; it is not permission.
 | `ky` | 138 | [Disclaimer](https://kentucky.gov/policies/Pages/disclaimer.aspx) | "© 2022 Commonwealth of Kentucky. All rights reserved." None found on reuse. |
 | `la` | 21 | [Disclaimer](https://ldh.la.gov/page/disclaimer), from the Wayback Machine | "LDH supports public access to the information provided on this website." No grant. |
 | `mi` | 49 | [Policies](https://www.michigan.gov/som/footer/policies) | No copying unless the law provides; no automated access; no commercial use. See above. |
-| `mn` | 7 | [Policies](https://mn.gov/portal/about/policies/) | Not reached: a bot check. None found on DHS's pages. |
+| `mn` | 7 | [About this website](https://mn.gov/portal/about-minnesota/about-mn-gov.jsp), saved by hand | "State agency authored documents are in the public domain. Copyright and access restrictions apply." |
 | `mo` | 43 | [Data policy](https://mo.gov/data-policy) | Covers data.mo.gov's feeds, not these reports. None found for dss.mo.gov. |
 | `ms` | 23 | [mdhs.ms.gov](https://www.mdhs.ms.gov/) | "© Copyright 2026 Mississippi Department of Human Services All Rights Reserved". None found on reuse. |
-| `mt` | 178 | [Legal resources](https://dphhs.mt.gov/AboutUs/LegalResources/index) | None found; mt.gov's policy pages not reached. |
+| `mt` | 178 | [Legal resources](https://dphhs.mt.gov/AboutUs/LegalResources/index) and the state's Internet Privacy and Security Policy (2023), saved by hand | None found. |
 | `nc` | 76 | [Terms of use](https://www.nc.gov/disclaimer-terms-use) | Non-commercial use, "without alteration", cited. See above. |
 | `nj` | 45 | [Legal statement](https://www.nj.gov/nj/legal.shtml), section F | "anyone may view, copy or distribute State information found here without obligation to the State". |
 | `ny` | 3 | [OPEN-NY terms](https://data.ny.gov/download/77gx-ii52/application/pdf) | "You are welcome to freely download and use this Content"; no attribution required. |
-| `oh` | 24 | [jfs.ohio.gov](https://jfs.ohio.gov/public-assistance/public-assistance-monthly-statistics-pams) | Not reached: every page answers 404 to us and to the Wayback Machine. |
+| `oh` | 24 | [jfs.ohio.gov](https://jfs.ohio.gov/public-assistance/public-assistance-monthly-statistics-pams), [ohio.gov/privacy](https://ohio.gov/privacy) | Not reached: jfs.ohio.gov answers 404 to us and to the Wayback Machine, and ohio.gov's policy page is drawn by script, with no text in a saved copy or a capture. |
 | `or` | 4 | [Terms](https://www.oregon.gov/pages/terms-and-conditions.aspx) | Trademarks and copyright notices only. The dashboard's [repository](https://github.com/bglass-odhs/SNAP_Dashboard_Page) has no license. |
 | `pa` | 4 | [Data policy](https://data.pa.gov/data-policy) | Dataset license "Public Domain"; "offered free and without restriction"; credit asked. |
 | `sc` | 24 | [Disclaimer](https://dss.sc.gov/disclaimer/) | "Copyright © 2026 South Carolina Department of Social Services". None found on reuse. |
