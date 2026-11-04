@@ -111,11 +111,20 @@ Act says "Any person may inspect and copy the public records of any public
 agency" (IC 5-14-3-3(a)). The Act limits what a requester may do with what
 it receives only for data delivered on disk or tape under an agency's rule
 and for lists of names and addresses; a published statistical report is
-neither. Michigan's Freedom of Information Act gives "a person … a right to
+neither. Indiana's Public Access Counselor has written that "a public
+agency may not claim a copyright on a public record which would normally
+be a disclosable public record. Such a record is, for all intents and
+purpose, the very definition of public domain" (advisory opinion
+[15-FC-55](https://www.in.gov/pac/files/advisory/15-FC-55_consolidated.pdf),
+2015). Michigan's Freedom of Information Act gives "a person … a right to
 inspect, copy, or receive copies of the requested public record of the
-public body" (MCL 15.233(1)). The Indiana monthly management reports and
-the Michigan Green Books are public records of the agencies that publish
-them.
+public body" (MCL 15.233(1)). The state's own open data portal has carried
+Green Book county caseload tables since 2018, marked as official data,
+with no license attached
+([GB_FAPCaseload](https://data.michigan.gov/d/yafx-ycgb),
+[GB_FAPALL](https://data.michigan.gov/d/suhx-pv7r)). The Indiana monthly
+management reports and the Michigan Green Books are public records of the
+agencies that publish them.
 
 Michigan's terms also forbid reaching the site "through any automated
 means (including, but not limited to, use of scripts, web crawlers or
