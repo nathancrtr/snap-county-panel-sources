@@ -1,0 +1,512 @@
+{
+  "id" : "g7bd-zbqw",
+  "name" : "DSS - People Served by Town and Type of Assistance (TOA) by Month - CY 2023-2026",
+  "assetType" : "dataset",
+  "attribution" : "Department of Social Services",
+  "averageRating" : 0,
+  "category" : "Health and Human Services",
+  "createdAt" : 1686685860,
+  "description" : "In order to facilitate public review and access, enrollment data published on the Open Data Portal is provided as promptly as possible after the end of each month or year, as applicable to the data set. Due to eligibility policies and operational processes, enrollment can vary slightly after publication. Please be aware of the point-in-time nature of the published data when comparing to other data published or shared by the Department of Social Services, as this data may vary slightly.\n\nAs a general practice, for monthly data sets published on the Open Data Portal, DSS will continue to refresh the monthly enrollment data for three months, after which time it will remain static. For example, when March data is published the data in January and February will be refreshed. When April data is published, February and March data will be refreshed, but January will not change. This allows the Department to account for the most common enrollment variations in published data while also ensuring that data remains as stable as possible over time. In the event of a significant change in enrollment data, the Department may republish reports and will notate such republication dates and reasons accordingly.\nIn March 2020, Connecticut opted to add a new Medicaid coverage group: the COVID-19 Testing Coverage for the Uninsured. Enrollment data on this limited-benefit Medicaid coverage group is being incorporated into Medicaid data effective January 1, 2021. Enrollment data for this coverage group prior to January 1, 2021, was listed under State Funded Medical. Effective January 1, 2021, this coverage group have been separated: (1) the COVID-19 Testing Coverage for the Uninsured is now G06-I and is now listed as a limited benefit plan that rolls up into “Program Name” of Medicaid and “Medical Benefit Plan” of HUSKY Limited Benefit; (2) the emergency medical coverage has been separated into G06-II as a limited benefit plan that rolls up into “Program Name” of Emergency Medical and “Medical Benefit Plan” of Other Medical. An historical accounting of enrollment of the specific coverage group starting in calendar year 2020 will also be published separately.\nThe data represents number of active recipients who received benefits from a type of assistance (TOA) in that calendar year and month. A recipient may have received benefits from multiple TOAs in the same month; if so that recipient will be included in multiple categories in this dataset (counted more than once.) \nFor privacy considerations, a count of zero is used for counts less than five.\n\nThe methodology for determining the address of the recipients changed:\n    1. The address of a recipient in the ImpaCT system is now correctly determined specific to that month instead of using the address of the most recent month. This resulted in some shuffling of the recipients among townships starting in October 2016.\n    2. If, in a given month, a recipient has benefit records in both the HIX system and in the ImpaCT system, the address of the recipient is now calculated as follows to resolve conflicts: Use the residential address in ImpaCT if it exists, else use the mailing address in ImpaCT if it exists, else use the address in HIX. This resulted in a reduction in counts for most townships starting in March 2017 because a single address is now used instead of two when the systems do not agree.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 1672,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39677000,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1686686871,
+  "publicationGroup" : 19180903,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1794320953,
+  "rowsUpdatedBy" : "fdda-4dst",
+  "tableId" : 19180903,
+  "totalTimesRated" : 0,
+  "viewCount" : 1530,
+  "viewLastModified" : 1794320930,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1689602445,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5636100,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1689602445,
+    "targetAudience" : "public",
+    "workflowId" : 2184,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1689602445,
+      "failureCount" : 0,
+      "startedAt" : 1689602445,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "fdda-4dst",
+      "displayName" : "Vijay Subramaniam"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 576904348,
+    "name" : "year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147177077,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023",
+        "count_1" : "79634"
+      }, {
+        "item" : "2024",
+        "count_1" : "79103"
+      }, {
+        "item" : "2025",
+        "count_1" : "76619"
+      }, {
+        "item" : "2026",
+        "count_1" : "63755"
+      } ],
+      "smallest" : "2023",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 576904349,
+    "name" : "month",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "month",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147177078,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "12",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5",
+        "count_1" : "26216"
+      }, {
+        "item" : "4",
+        "count_1" : "26198"
+      }, {
+        "item" : "3",
+        "count_1" : "26157"
+      }, {
+        "item" : "1",
+        "count_1" : "26131"
+      }, {
+        "item" : "2",
+        "count_1" : "26088"
+      }, {
+        "item" : "8",
+        "count_1" : "25933"
+      }, {
+        "item" : "7",
+        "count_1" : "25883"
+      }, {
+        "item" : "9",
+        "count_1" : "25883"
+      }, {
+        "item" : "10",
+        "count_1" : "25871"
+      }, {
+        "item" : "6",
+        "count_1" : "25844"
+      }, {
+        "item" : "11",
+        "count_1" : "19456"
+      }, {
+        "item" : "12",
+        "count_1" : "19451"
+      } ],
+      "smallest" : "1",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 576904344,
+    "name" : "toa",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "toa",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147177073,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "X25",
+      "null" : "0",
+      "top" : [ {
+        "item" : "TP24",
+        "count_1" : "7866"
+      }, {
+        "item" : "X02",
+        "count_1" : "7866"
+      }, {
+        "item" : "X25",
+        "count_1" : "7861"
+      }, {
+        "item" : "TP09",
+        "count_1" : "7849"
+      }, {
+        "item" : "X07",
+        "count_1" : "7847"
+      }, {
+        "item" : "X03",
+        "count_1" : "7815"
+      }, {
+        "item" : "TP23",
+        "count_1" : "7812"
+      }, {
+        "item" : "X10",
+        "count_1" : "7803"
+      }, {
+        "item" : "W01",
+        "count_1" : "7786"
+      }, {
+        "item" : "B01",
+        "count_1" : "7782"
+      }, {
+        "item" : "M01",
+        "count_1" : "7742"
+      }, {
+        "item" : "B02",
+        "count_1" : "7647"
+      }, {
+        "item" : "TP26",
+        "count_1" : "7614"
+      }, {
+        "item" : "D01",
+        "count_1" : "7524"
+      }, {
+        "item" : "S03",
+        "count_1" : "7517"
+      }, {
+        "item" : "S02",
+        "count_1" : "7471"
+      }, {
+        "item" : "D25",
+        "count_1" : "7449"
+      }, {
+        "item" : "S95",
+        "count_1" : "7437"
+      }, {
+        "item" : "X01",
+        "count_1" : "7428"
+      }, {
+        "item" : "SS",
+        "count_1" : "7372"
+      } ],
+      "smallest" : "B01",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : { }
+  }, {
+    "id" : 576904345,
+    "name" : "township",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "township",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147177074,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "Woodstock",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Hartford",
+        "count_1" : "2562"
+      }, {
+        "item" : "Bridgeport",
+        "count_1" : "2550"
+      }, {
+        "item" : "Waterbury",
+        "count_1" : "2515"
+      }, {
+        "item" : "Stamford",
+        "count_1" : "2509"
+      }, {
+        "item" : "New Haven",
+        "count_1" : "2471"
+      }, {
+        "item" : "New Britain",
+        "count_1" : "2449"
+      }, {
+        "item" : "Norwalk",
+        "count_1" : "2432"
+      }, {
+        "item" : "Danbury",
+        "count_1" : "2418"
+      }, {
+        "item" : "East Hartford",
+        "count_1" : "2412"
+      }, {
+        "item" : "West Haven",
+        "count_1" : "2398"
+      }, {
+        "item" : "Manchester",
+        "count_1" : "2377"
+      }, {
+        "item" : "Meriden",
+        "count_1" : "2371"
+      }, {
+        "item" : "Bristol",
+        "count_1" : "2370"
+      }, {
+        "item" : "Torrington",
+        "count_1" : "2363"
+      }, {
+        "item" : "West Hartford",
+        "count_1" : "2361"
+      }, {
+        "item" : "Norwich",
+        "count_1" : "2338"
+      }, {
+        "item" : "New London",
+        "count_1" : "2310"
+      }, {
+        "item" : "Middletown",
+        "count_1" : "2283"
+      }, {
+        "item" : "Stratford",
+        "count_1" : "2281"
+      }, {
+        "item" : "Hamden",
+        "count_1" : "2273"
+      } ],
+      "smallest" : "Andover",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : { }
+  }, {
+    "id" : 576904346,
+    "name" : "description",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "description",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147177075,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "TFA Cash - Diversion",
+      "null" : "0",
+      "top" : [ {
+        "item" : "MSP - Qualified Medicare Beneficiaries",
+        "count_1" : "7866"
+      }, {
+        "item" : "HUSKY D - Low Income Adults",
+        "count_1" : "7866"
+      }, {
+        "item" : "HUSKY A - Children",
+        "count_1" : "7861"
+      }, {
+        "item" : "SNAP - Supplemental Nutritional Assistance Program - Federal",
+        "count_1" : "7849"
+      }, {
+        "item" : "HUSKY A -  Parents/Caretaker Relatives",
+        "count_1" : "7847"
+      }, {
+        "item" : "HUSKY A - Transitional Medical Assistance",
+        "count_1" : "7815"
+      }, {
+        "item" : "MSP - Specified Low Income Medicare Beneficiaries",
+        "count_1" : "7812"
+      }, {
+        "item" : "HUSKY A - Newborns",
+        "count_1" : "7803"
+      }, {
+        "item" : "HUSKY C - Home and Community Based Services",
+        "count_1" : "7786"
+      }, {
+        "item" : "HUSKY B - Band 1 (CHIP)",
+        "count_1" : "7782"
+      }, {
+        "item" : "HUSKY A - Postpartum",
+        "count_1" : "7742"
+      }, {
+        "item" : "HUSKY B - Band 2 (CHIP)",
+        "count_1" : "7647"
+      }, {
+        "item" : "MSP - Additional Low Income Medicare Beneficiaries",
+        "count_1" : "7614"
+      }, {
+        "item" : "HUSKY A - Children Receiving Title IV-E Payments",
+        "count_1" : "7524"
+      }, {
+        "item" : "HUSKY C - Aged, Blind , Disabled not eligible for State Supplement Cash",
+        "count_1" : "7517"
+      }, {
+        "item" : "HUSKY C - Aged, Blind , Disabled eligible for but not receiving State Supplement Cash",
+        "count_1" : "7471"
+      }, {
+        "item" : "HUSKY A - DCF - Non-IV-E Foster Care/Guardianship",
+        "count_1" : "7449"
+      }, {
+        "item" : "HUSKY C - Medically Needy Aged, Blind , Disabled",
+        "count_1" : "7437"
+      }, {
+        "item" : "HUSKY A - Pregnant Women",
+        "count_1" : "7428"
+      }, {
+        "item" : "State Supplement Cash",
+        "count_1" : "7372"
+      } ],
+      "smallest" : "Connecticut Home Care Program For the Elderly (non-Medicaid)",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : { }
+  }, {
+    "id" : 576904347,
+    "name" : "count",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "count",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147177076,
+    "cachedContents" : {
+      "non_null" : "299111",
+      "largest" : "43459",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count_1" : "90929"
+      }, {
+        "item" : "5",
+        "count_1" : "11138"
+      }, {
+        "item" : "6",
+        "count_1" : "9491"
+      }, {
+        "item" : "7",
+        "count_1" : "7838"
+      }, {
+        "item" : "8",
+        "count_1" : "6714"
+      }, {
+        "item" : "9",
+        "count_1" : "5927"
+      }, {
+        "item" : "10",
+        "count_1" : "5062"
+      }, {
+        "item" : "11",
+        "count_1" : "4732"
+      }, {
+        "item" : "12",
+        "count_1" : "4291"
+      }, {
+        "item" : "13",
+        "count_1" : "3857"
+      }, {
+        "item" : "14",
+        "count_1" : "3629"
+      }, {
+        "item" : "15",
+        "count_1" : "3395"
+      }, {
+        "item" : "16",
+        "count_1" : "3339"
+      }, {
+        "item" : "17",
+        "count_1" : "3279"
+      }, {
+        "item" : "18",
+        "count_1" : "2844"
+      }, {
+        "item" : "19",
+        "count_1" : "2784"
+      }, {
+        "item" : "20",
+        "count_1" : "2713"
+      }, {
+        "item" : "21",
+        "count_1" : "2578"
+      }, {
+        "item" : "23",
+        "count_1" : "2288"
+      }, {
+        "item" : "22",
+        "count_1" : "2275"
+      } ],
+      "smallest" : "0",
+      "count" : "299111",
+      "cardinality" : "299111"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Agency" : {
+        "Agency" : "Department of Social Services"
+      },
+      "Details" : {
+        "Update Frequency" : "Monthly",
+        "Temporal Coverage" : "2023-2026",
+        "Geographic Unit" : "Municipality"
+      }
+    },
+    "rowLabel" : "year, town, and TOA",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "fdda-4dst",
+    "displayName" : "Vijay Subramaniam",
+    "screenName" : "Vijay Subramaniam",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "fdda-4dst",
+    "displayName" : "Vijay Subramaniam",
+    "screenName" : "Vijay Subramaniam",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "dss", "enrollment counts", "types of assistance", "monthly" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
