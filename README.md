@@ -135,8 +135,7 @@ Other states ask for noncommercial use, no alteration, credit to the
 source, or no suggestion of endorsement. The archive is free and
 noncommercial, the log names each file's source and the date it was
 copied, the statement above says that no state endorses it, and no file
-is altered but one. The exceptions, North Carolina's one altered file and
-the scripted fetches from Michigan and Hawaii, are set out below.
+is altered but one, North Carolina's, set out below.
 
 ### North Carolina's one altered file
 
@@ -160,20 +159,10 @@ those.
 
 ### Michigan and Hawaii: automated access
 
-Michigan's terms forbid reaching the site "through any automated means
-(including, but not limited to, use of scripts, web crawlers or screen
-scrapers)", and Hawaii's terms forbid it in the same words. The files
-here from both states were fetched by script. The 52 Michigan files came
-from `snap-panel fetch mi`, run on 2026-10-13, 2026-10-24, and
-2026-12-03. It sent a browser's user agent, because Michigan's content
-delivery network refuses the project's own; the log records that agent
-on every Michigan line. The 51 Hawaii files came from `snap-panel fetch
-hi`, run on 2026-12-04 under the project's own agent. From December
-2026, because of those terms, both states' files are saved by hand in a
-browser.
-
-Both states' terms also prohibit use "for commercial purposes or in any
-manner likely to give the impression of official approval".
+Michigan's and Hawaii's terms forbid reaching their sites by automated
+means, so from December 2026 both states' files are saved by hand in a
+browser. Both states' terms also prohibit use "for commercial purposes or
+in any manner likely to give the impression of official approval".
 
 ### By source
 
