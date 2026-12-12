@@ -62,6 +62,9 @@ the file here.
   BLS lines from 2026-10-03 and 2026-10-14 (lines 62 to 67 and 1874 to
   1879) that address is the maintainer's personal one, since replaced by
   hi@nthncrtr.com. Those lines stay too.
+- The log's `fns_qc` lines record the SNAP Quality Control public-use files,
+  which Mathematica prepares for the FNA, fetched for a related study. Those
+  files are not kept here.
 
 ## Rights
 
@@ -71,12 +74,9 @@ applies to what:
 - The fetch log, this README and `LICENSE` are under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Files from agencies of the United States government (the `fns_*`
-  directories other than `fns_qc`, the `census_*` directories and
+  directories, the `census_*` directories and
   `bls_laus_county`) are not subject to copyright in the United States
   (17 U.S.C. 105).
-- `fns_qc` holds the SNAP Quality Control public-use files, which
-  Mathematica prepares for the FNA and serves from snapqcdata.net under a
-  "© 2020 Mathematica" footer. Rights in them stay with their holders.
 - Rights in every other file stay with the state agency that published it.
   This repository grants no license to them. They are kept here as fair
   use, on the basis below. Whoever copies a state's files from here takes
@@ -174,8 +174,7 @@ named carry no statement about reuse; it is not permission.
 
 | Directory | Files | Page checked | What it says |
 |---|---|---|---|
-| `fns_*` but `fns_qc` | 116 | [fna.usda.gov](https://www.fna.usda.gov/) | No statement on the FNA's pages; USDA's policy pages refuse us. Federal works, 17 U.S.C. 105. |
-| `fns_qc` | 3 | [snapqcdata.net](https://snapqcdata.net/) | "© 2020 Mathematica". No terms page. |
+| `fns_*` | 116 | [fna.usda.gov](https://www.fna.usda.gov/) | No statement on the FNA's pages; USDA's policy pages refuse us. Federal works, 17 U.S.C. 105. |
 | `census_*` | 9 | [Citation](https://www.census.gov/about/policies/citation.html) | Asks users to "cite the Census Bureau as the source of the original data". |
 | `bls_laus_county` | 6 | [Copyright](https://www.bls.gov/opub/copyright-information.htm) | "everything that we publish … is in the public domain"; asks that BLS be cited. |
 | `al` | 44 | [Facts and Figures](https://dhr.alabama.gov/facts-and-figures/) and [Alabama.gov's terms of use](https://www.alabama.gov/terms-of-use), the second read in a browser | "Copyright © 2026 Alabama Department of Human Resources All rights reserved." in the page's footer, whose "Statements & Policies" link did not load. Alabama.gov's terms hold a copyright-complaint procedure. None found on reuse. |

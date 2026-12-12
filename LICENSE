@@ -12,18 +12,11 @@ not have one license.
 
 2. Files from agencies of the United States government
 
-   The fns_* directories other than fns_qc, the census_* directories and
+   The fns_* directories, the census_* directories and
    bls_laus_county hold works of the United States government, which are
    not subject to copyright in the United States (17 U.S.C. 105).
 
-3. fns_qc
-
-   The SNAP Quality Control public-use files, prepared for the FNA by
-   Mathematica and served under a Mathematica copyright notice. Rights in
-   them stay with their holders, and this repository grants no license to
-   them.
-
-4. Files from state agencies
+3. Files from state agencies
 
    Every other directory holds files a state agency published. Rights in
    them stay with that agency, and this repository grants no license to
