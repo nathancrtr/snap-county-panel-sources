@@ -51,9 +51,9 @@ the file here.
   the workbook as served (`355fbe32…`); lines 3433 to 3435 record the same
   fetches again with the hash of the redacted copy stored here
   (`1ed187f2…`) and the note. The earlier lines stay, as the log only grows.
-- A second exception, not used so far: when an agency objects to its files
-  being kept here, they are removed from the current tree (see Rights).
-  Their log lines stay.
+- A second exception, not used so far: an agency that objects to its files
+  being kept here can write to hi@nthncrtr.com, and they are then removed
+  from the current tree. Their log lines stay.
 - Files reach this directory only through the panel's archiver
   (`src/snap_panel/fetch/archive.py`), which writes the log line.
 - The BLS county unemployment file (`bls_laus_county`, 337 MB a vintage) is
@@ -79,8 +79,9 @@ applies to what:
   (17 U.S.C. 105).
 - Rights in every other file stay with the state agency that published it.
   This repository grants no license to them. They are kept here as fair
-  use, on the basis below. Whoever copies a state's files from here takes
-  them on that state's terms, set out by source below.
+  use (see [Why the state files are here](#why-the-state-files-are-here)).
+  Whoever copies a state's files from here takes them on that state's
+  terms.
 
 Neither this archive, the panel built from it, nor their maintainer is
 endorsed by any state or federal agency. Each
