@@ -1,3 +1,6 @@
 # The BLS LAUS file is logged with its hash and not stored (337 MB a vintage); `snap-panel fetch laus` fetches it again.
 bls_laus_county/**/la.data.*
 .DS_Store
+# FNA's Quality Control public-use files are not kept in this repository (2026-12). They live
+# in a private repository; this line stops a fetch from adding them back by accident.
+/fns_qc/

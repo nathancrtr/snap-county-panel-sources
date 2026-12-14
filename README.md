@@ -1,14 +1,16 @@
-# SNAP county panel: the archive
+# SNAP County Panel: the archive
 
-Every file the [SNAP county panel](https://github.com/nathancrtr/snap-county-panel)
-reads, stored as the publishing agency served it, with a log of each fetch.
-The panel's parsers read these files and nothing else, so every number in
+The [SNAP County Panel](https://github.com/nathancrtr/snap-county-panel) is an
+independent dataset of SNAP counts below the state level. This archive holds
+every file it reads, stored as the publishing agency served it, with a log of
+each fetch. The panel's parsers read these files and nothing else, so every number in
 the panel can be traced to a file here by its hash.
 
-This repository is the panel's `data/raw/` directory, mounted there as a
-git submodule. It is large (about half a gigabyte packed) because it holds
-PDFs, workbooks and dashboard captures from 38 states and several federal
-sources. Clone the panel without it unless you need the files:
+This repository, `snap-county-panel-sources`, is the panel's `data/raw/`
+directory, mounted there as a git submodule. It is large (about half a
+gigabyte packed) because it holds PDFs, workbooks and dashboard captures from
+38 states and several federal sources. Clone the panel without it unless you
+need the files:
 
 ```bash
 git clone https://github.com/nathancrtr/snap-county-panel            # code, docs, tests
@@ -98,3 +100,20 @@ The counts are facts, which copyright does not protect (*Feist
 Publications v. Rural Telephone Service*, 499 U.S. 340 (1991)).
 
 Keeping the files is fair use under 17 U.S.C. § 107.
+
+## History
+
+This repository was split from the panel's repository on 2026-10-29. Its
+history is the history of `data/raw/` there, rewritten with `git filter-repo`
+to this root; the one record-level file is absent from every commit.
+
+In December 2026 that history was filtered again to make this repository,
+with the `fns_qc/` directory (FNA's Quality Control public-use files, which
+the panel does not read) removed from every commit. The repository it was
+made from, `snap-county-panel-archive`, stays private. Its three `fns_qc` log
+lines are kept in `fetch_log.jsonl`, so the log names three files this
+repository does not hold. Every commit message was regenerated from what
+the commit adds, so a message lists directories, file counts and log lines
+and nothing else. `history/commit-map-2026-12.txt` maps each commit of
+the private repository to its commit here, for the panel commits that pin the
+old ones.

@@ -1,21 +1,22 @@
 # AGENTS.md
 
-The archive for the [SNAP county panel](https://github.com/nathancrtr/snap-county-panel):
+`snap-county-panel-sources`, the archive for the [SNAP County Panel](https://github.com/nathancrtr/snap-county-panel):
 every file the panel reads, stored as the publishing agency served it, with a log of each
 fetch (`fetch_log.jsonl`). It is the panel's `data/raw/` directory, mounted there as a git
 submodule, and the panel's parsers read these files and nothing else. There is no code,
 build or test suite here.
 
-The archiving rules live in the panel repository's `AGENTS.md` (its `CLAUDE.md` until that
-rename merges). Read them there; this file does not restate them.
+The archiving rules live in the panel repository's `AGENTS.md`. Read them there; this file
+does not restate them.
 
 ## Read first
 
-1. `README.md`: layout, the append-only rule, the one redaction, rights, and the split
-   from the panel's history on 2026-10-29.
+1. `README.md`: layout, the append-only rule, the one redaction, rights, the split
+   from the panel's history on 2026-10-29, and the December 2026 filter that made this
+   repository.
 2. The panel's `AGENTS.md`: the fetch commands and the weekly scheduled fetch under
    "Commands", and the bullets on `data/raw/` and `fetch/archive.py` under "Conventions".
-3. `fetch_log.jsonl`, by `head`, `tail` or `grep` only (about 3,700 lines, 2.4 MB).
+3. `fetch_log.jsonl`, by `head`, `tail` or `grep` only (about 5,500 lines, 3.4 MB).
 
 The repository is about 900 MB of PDFs, workbooks and dashboard captures. Inspect the log,
 the README and the directory structure; don't open data files wholesale.
@@ -43,6 +44,13 @@ find the file here.
 - The BLS county unemployment file (`bls_laus_county/**/la.data.*`, 337 MB a vintage) is
   gitignored. Its log lines say `stored: true` because the archiver wrote it to disk in the
   panel's checkout; it is not in git. Never force-add it.
+- This repository's history was filtered from the private `snap-county-panel-archive` in
+  December 2026 to drop `fns_qc/` (FNA's Quality Control files, which the panel does not
+  read); that repository stays private, as the full backup. `fns_qc/` is gitignored here and
+  its three log lines are kept. Never commit a file under it, and never push this
+  repository's branches to the old one or the old one's to here: the two histories part at
+  the commit that added `fns_qc/` (2026-10-15). `history/commit-map-2026-12.txt` maps old
+  commits to new.
 - The live mount is `~/repos/snap-county-panel/data/raw`, and it is this repository's main
   worktree. Don't edit, commit or switch branches there; it is the copy the panel's main
   checkout builds from.
@@ -58,13 +66,6 @@ shasum -a 256 <source_id>/<fetch-date>/<file>   # compare with the log line's sh
 
 Fetched files are committed straight to `main`, with a subject naming the source, the
 fetch date and what changed, and a PR in the panel moves its `data/raw` pointer to that
-commit. The panel's `scripts/scheduled-fetch.sh` does both every Monday for Indiana, Texas,
-Kentucky, Idaho and Virginia, in its own worktree. Changes to the README or other docs go
-through a PR.
-
-Open as of 2026-11-07: PR #1 (`rights-terms-2026-11`, "Rights by source, a LICENSE, and
-the log's known oddities") adds `LICENSE`, a rights table by directory, and README notes
-on the log. It corrects the README's claim that log paths are relative to this directory,
-names the log lines that carry the North Carolina workbook's as-served hash (later restated
-with the redacted copy's) and the BLS lines with an old contact address, and fixes the
-state count to 26. Until it merges, the README on `main` is wrong on those points.
+commit. A weekly job on the maintainer's machine does both every Monday for Indiana, Texas,
+Kentucky, Idaho, Oklahoma and Virginia, in its own worktree. Changes to the README or other
+docs go through a PR.
