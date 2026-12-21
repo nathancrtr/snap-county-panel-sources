@@ -54,7 +54,7 @@ the file here.
   fetches again with the hash of the redacted copy stored here
   (`1ed187f2…`) and the note. The earlier lines stay, as the log only grows.
 - A second exception, not used so far: an agency that objects to its files
-  being kept here can write to hi@nthncrtr.com, and they are then removed
+  being kept here can write to nathan@snapcountypanel.org, and they are then removed
   from the current tree. Their log lines stay.
 - Files reach this directory only through the panel's archiver
   (`src/snap_panel/fetch/archive.py`), which writes the log line.
