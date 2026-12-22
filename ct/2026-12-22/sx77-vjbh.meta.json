@@ -1,0 +1,348 @@
+{
+  "id" : "sx77-vjbh",
+  "name" : "DSS Program Participation by Month CY 2012-2026",
+  "assetType" : "dataset",
+  "attribution" : "Department of Social Services",
+  "averageRating" : 0,
+  "category" : "Health and Human Services",
+  "createdAt" : 1536792617,
+  "description" : "In order to facilitate public review and access, enrollment data published on the Open Data Portal is provided as promptly as possible after the end of each month or year, as applicable to the data set. Due to eligibility policies and operational processes, enrollment can vary slightly after publication. Please be aware of the point-in-time nature of the published data when comparing to other data published or shared by the Department of Social Services, as this data may vary slightly.\n\nAs a general practice, for monthly data sets published on the Open Data Portal, DSS will continue to refresh the monthly enrollment data for three months, after which time it will remain static. For example, when March data is published the data in January and February will be refreshed. When April data is published, February and March data will be refreshed, but January will not change. This allows the Department to account for the most common enrollment variations in published data while also ensuring that data remains as stable as possible over time. In the event of a significant change in enrollment data, the Department may republish reports and will notate such republication dates and reasons accordingly.\nIn March 2020, Connecticut opted to add a new Medicaid coverage group: the COVID-19 Testing Coverage for the Uninsured. Enrollment data on this limited-benefit Medicaid coverage group is being incorporated into Medicaid data effective January 1, 2021. Enrollment data for this coverage group prior to January 1, 2021, was listed under State Funded Medical. Effective January 1, 2021, this coverage group have been separated: (1) the COVID-19 Testing Coverage for the Uninsured is now G06-I and is now listed as a limited benefit plan that rolls up into “Program Name” of Medicaid and “Medical Benefit Plan” of HUSKY Limited Benefit; (2) the emergency medical coverage has been separated into G06-II as a limited benefit plan that rolls up into “Program Name” of Emergency Medical and “Medical Benefit Plan” of Other Medical. An historical accounting of enrollment of the specific coverage group starting in calendar year 2020 will also be published separately.\nThis data represents number of active recipients who received benefits under a program in that calendar year and month. A recipient may have received benefits from multiple programs in the same month; if so that recipient will be included in multiple categories in this dataset (counted more than once.)\n2021 is a partial year.\nFor privacy considerations, a count of zero is used for counts less than five.\nNOTE: On April 22, 2019 the methodology for determining HUSKY A Newborn recipients changed, which caused an increase of recipients for that benefit starting in October 2016. We now count recipients recorded in the ImpaCT system as well as in the HIX system for that assistance type, instead using HIX exclusively.\nAlso, corrections in the ImpaCT system for January and February 2019 caused the addition of around 2000 and 3000 recipients respectively, and the counts for many types of assistance (e.g. SNAP) were adjusted upward for those 2 months.\nAlso, the methodology for determining the address of the recipients changed:\n    1. The address of a recipient in the ImpaCT system is now correctly determined specific to that month instead of using the address of the most recent month. This resulted in some shuffling of the recipients among townships starting in October 2016.\n    2. If, in a given month, a recipient has benefit records in both the HIX system and in the ImpaCT system, the address of the recipient is now calculated as follows to resolve conflicts: Use the residential address in ImpaCT if it exists, else use the mailing address in ImpaCT if it exists, else use the address in HIX. This resulted in a reduction in counts for most townships starting in March 2017 because a single address is now used instead of two when the systems do not agree.\nNOTE: On February 14 2019, the enrollment counts for 2012-2015 across all programs were updated to account for an error in the data integration process. As a result, the count of the number of people served increased by 13% for 2012, 10% for 2013, 8% for 2014 and 4% for 2015. Counts for 2016, 2017 and 2018 remain unchanged.\nNOTE: On 11/30/2018 the counts were revised because of a change in the way active recipients were counted in one source system.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 2841,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1540395114,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 29687010,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1536792737,
+  "publicationGroup" : 15512914,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796914678,
+  "rowsUpdatedBy" : "fdda-4dst",
+  "tableId" : 15512914,
+  "totalTimesRated" : 0,
+  "viewCount" : 5731,
+  "viewLastModified" : 1796914675,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1536794800,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 819423,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1536794800,
+    "targetAudience" : "public",
+    "workflowId" : 2184,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vzjp-2s7y",
+      "displayName" : "Greg Brooks"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 374757202,
+    "name" : "year_month",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "year_month",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 69299612,
+    "cachedContents" : {
+      "largest" : "2026-11",
+      "non_null" : "2582",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2019-02",
+        "count" : "17"
+      }, {
+        "item" : "2018-07",
+        "count" : "17"
+      }, {
+        "item" : "2017-11",
+        "count" : "17"
+      }, {
+        "item" : "2018-05",
+        "count" : "16"
+      }, {
+        "item" : "2026-10",
+        "count" : "16"
+      }, {
+        "item" : "2018-10",
+        "count" : "16"
+      }, {
+        "item" : "2017-08",
+        "count" : "16"
+      }, {
+        "item" : "2018-08",
+        "count" : "16"
+      }, {
+        "item" : "2017-09",
+        "count" : "16"
+      }, {
+        "item" : "2017-03",
+        "count" : "16"
+      }, {
+        "item" : "2018-06",
+        "count" : "16"
+      }, {
+        "item" : "2019-04",
+        "count" : "16"
+      }, {
+        "item" : "2017-04",
+        "count" : "16"
+      }, {
+        "item" : "2019-03",
+        "count" : "16"
+      }, {
+        "item" : "2017-10",
+        "count" : "16"
+      }, {
+        "item" : "2017-12",
+        "count" : "16"
+      }, {
+        "item" : "2026-09",
+        "count" : "16"
+      }, {
+        "item" : "2018-09",
+        "count" : "16"
+      }, {
+        "item" : "2026-11",
+        "count" : "16"
+      }, {
+        "item" : "2017-07",
+        "count" : "15"
+      } ],
+      "smallest" : "2012-01",
+      "not_null" : "1331",
+      "count" : "2582",
+      "cardinality" : "2582"
+    },
+    "format" : { }
+  }, {
+    "id" : 374757203,
+    "name" : "program",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "program",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 69299613,
+    "cachedContents" : {
+      "largest" : "TFA",
+      "non_null" : "2568",
+      "null" : "14",
+      "top" : [ {
+        "item" : "MSP",
+        "count" : "179"
+      }, {
+        "item" : "CHCPE",
+        "count" : "179"
+      }, {
+        "item" : "State Funded Medical",
+        "count" : "179"
+      }, {
+        "item" : "Medicaid",
+        "count" : "179"
+      }, {
+        "item" : "Social Work Services",
+        "count" : "179"
+      }, {
+        "item" : "SAGA",
+        "count" : "179"
+      }, {
+        "item" : "SNAP",
+        "count" : "179"
+      }, {
+        "item" : "State Supplement",
+        "count" : "179"
+      }, {
+        "item" : "TFA",
+        "count" : "179"
+      }, {
+        "item" : "SAGA Funeral",
+        "count" : "170"
+      }, {
+        "item" : "Refugee Cash",
+        "count" : "165"
+      }, {
+        "item" : "CHIP",
+        "count" : "122"
+      }, {
+        "item" : "Medical",
+        "count" : "117"
+      }, {
+        "item" : "ConnTRANS",
+        "count" : "109"
+      }, {
+        "item" : "CADAP",
+        "count" : "94"
+      }, {
+        "item" : "State Medical",
+        "count" : "80"
+      }, {
+        "item" : "Emergency Medical",
+        "count" : "71"
+      }, {
+        "item" : "CHIP Buy-In",
+        "count" : "16"
+      }, {
+        "item" : "Repatriation",
+        "count" : "13"
+      } ],
+      "smallest" : "CADAP",
+      "not_null" : "1331",
+      "count" : "2582",
+      "cardinality" : "2582"
+    },
+    "format" : { }
+  }, {
+    "id" : 374757204,
+    "name" : "active_recipients",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "active_recipients",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 69299614,
+    "cachedContents" : {
+      "largest" : "1042845",
+      "non_null" : "2582",
+      "average" : "115054.4921190893",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "145"
+      }, {
+        "item" : "5",
+        "count" : "26"
+      }, {
+        "item" : "19",
+        "count" : "19"
+      }, {
+        "item" : "10",
+        "count" : "17"
+      }, {
+        "item" : "6",
+        "count" : "14"
+      }, {
+        "item" : "18",
+        "count" : "13"
+      }, {
+        "item" : "22",
+        "count" : "12"
+      }, {
+        "item" : "9",
+        "count" : "11"
+      }, {
+        "item" : "7",
+        "count" : "10"
+      }, {
+        "item" : "12",
+        "count" : "10"
+      }, {
+        "item" : "11",
+        "count" : "8"
+      }, {
+        "item" : "21",
+        "count" : "8"
+      }, {
+        "item" : "13",
+        "count" : "7"
+      }, {
+        "item" : "105",
+        "count" : "7"
+      }, {
+        "item" : "8",
+        "count" : "7"
+      }, {
+        "item" : "23",
+        "count" : "7"
+      }, {
+        "item" : "92",
+        "count" : "7"
+      }, {
+        "item" : "84",
+        "count" : "6"
+      }, {
+        "item" : "17",
+        "count" : "6"
+      }, {
+        "item" : "25",
+        "count" : "5"
+      } ],
+      "smallest" : "0",
+      "not_null" : "1331",
+      "count" : "2582",
+      "sum" : "65696115",
+      "cardinality" : "2582"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Data Distribution and Statement of Liability.pdf",
+      "assetId" : "03daae55-74b1-42f3-a5c6-0556ae06632e",
+      "name" : "Data Distribution and Statement of Liability.pdf"
+    }, {
+      "filename" : "DSSEnrollmentDataReleaseSept2018.pdf",
+      "assetId" : "a5070843-163a-4a4f-9b02-96006c6e07b3",
+      "name" : "DSSEnrollmentDataReleaseSept2018.pdf"
+    } ],
+    "custom_fields" : {
+      "Agency" : {
+        "Agency" : "Department of Social Services"
+      },
+      "Details" : {
+        "Update Frequency" : "Monthly",
+        "Temporal Coverage" : "2012-2026",
+        "Geographic Unit" : "State"
+      }
+    },
+    "rowLabel" : "program and month",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "fdda-4dst",
+    "displayName" : "Vijay Subramaniam",
+    "screenName" : "Vijay Subramaniam",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "fdda-4dst",
+    "displayName" : "Vijay Subramaniam",
+    "screenName" : "Vijay Subramaniam",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "dss", "enrollment counts", "program", "monthly", "department of social services", "dss enrollment counts" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

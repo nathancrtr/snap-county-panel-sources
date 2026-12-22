@@ -1,0 +1,1353 @@
+{
+  "id" : "kd9x-cq7y",
+  "name" : "Supplemental Nutrition Assistance Program Individuals And Dollars 2004 - Current Monthly County & Statewide Human Services",
+  "assetType" : "dataset",
+  "attribution" : "Department of Human Services",
+  "averageRating" : 0,
+  "category" : "Human Services",
+  "createdAt" : 1501683716,
+  "description" : "Persons enrolled in Supplemental Nutrition Assistance Program (SNAP) for a given month. SNAP is a federal program administered by the State. This file contains the number of individuals enrolled in SNAP and the dollars spent for a given month. SNAP benefits (dollars) are 100% federally funded.\n*Due to the partial federal government shutdown, SNAP participants' February 2019 benefits were issued to EBT cards on or before Jan. 18, 2019",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 753,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "iconUrl" : "fileId:09b0e31f-d956-4723-8fc9-cd44e03aed22",
+  "indexUpdatedAt" : 1572981886,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locale" : "en_US",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 32795141,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1572981916,
+  "publicationGroup" : 14372743,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796762169,
+  "rowsUpdatedBy" : "6jh9-ydjy",
+  "tableId" : 16687805,
+  "totalTimesRated" : 0,
+  "viewCount" : 5984,
+  "viewLastModified" : 1796762125,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1533650473,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 1453342,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1533650473,
+    "targetAudience" : "public",
+    "workflowId" : 2176,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "6jh9-ydjy",
+      "displayName" : "Jere Matthews"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 437047023,
+    "name" : "State Name",
+    "dataTypeName" : "text",
+    "description" : "PA is the Pennsylvania abbreviation and the indicator for the State",
+    "fieldName" : "state_name",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308603,
+    "width" : 139,
+    "cachedContents" : {
+      "largest" : "PA",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PA",
+        "count" : "18700"
+      } ],
+      "smallest" : "PA",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 437047024,
+    "name" : "FIPS State Code",
+    "dataTypeName" : "text",
+    "description" : "The Federal Information Processing Standard (FIPS) code, used by the United States government to uniquely identify states and counties. FIPS codes are five-digit numbers; for Pennsylvania the codes start with 42 and are completed with the three-digit county code.  The state code is the first two digits of the five digit FIPS code.",
+    "fieldName" : "state_code",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 88994334,
+    "width" : 165,
+    "cachedContents" : {
+      "largest" : "42",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "42",
+        "count" : "18700"
+      } ],
+      "smallest" : "42",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 437047025,
+    "name" : "Calendar Year",
+    "dataTypeName" : "text",
+    "description" : "Calendar Year Number",
+    "fieldName" : "year",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 88994331,
+    "width" : 111,
+    "cachedContents" : {
+      "largest" : "2026",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2004",
+        "count" : "816"
+      }, {
+        "item" : "2005",
+        "count" : "816"
+      }, {
+        "item" : "2006",
+        "count" : "816"
+      }, {
+        "item" : "2007",
+        "count" : "816"
+      }, {
+        "item" : "2008",
+        "count" : "816"
+      }, {
+        "item" : "2009",
+        "count" : "816"
+      }, {
+        "item" : "2010",
+        "count" : "816"
+      }, {
+        "item" : "2011",
+        "count" : "816"
+      }, {
+        "item" : "2012",
+        "count" : "816"
+      }, {
+        "item" : "2013",
+        "count" : "816"
+      }, {
+        "item" : "2014",
+        "count" : "816"
+      }, {
+        "item" : "2015",
+        "count" : "816"
+      }, {
+        "item" : "2016",
+        "count" : "816"
+      }, {
+        "item" : "2017",
+        "count" : "816"
+      }, {
+        "item" : "2018",
+        "count" : "816"
+      }, {
+        "item" : "2019",
+        "count" : "816"
+      }, {
+        "item" : "2020",
+        "count" : "816"
+      }, {
+        "item" : "2021",
+        "count" : "816"
+      }, {
+        "item" : "2022",
+        "count" : "816"
+      }, {
+        "item" : "2023",
+        "count" : "816"
+      } ],
+      "smallest" : "2004",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 437047026,
+    "name" : "Month",
+    "dataTypeName" : "text",
+    "description" : "Calendar Month Number",
+    "fieldName" : "month",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 88994332,
+    "width" : 114,
+    "cachedContents" : {
+      "largest" : "9",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "9",
+        "count" : "1564"
+      }, {
+        "item" : "10",
+        "count" : "1564"
+      }, {
+        "item" : "11",
+        "count" : "1564"
+      }, {
+        "item" : "1",
+        "count" : "1564"
+      }, {
+        "item" : "2",
+        "count" : "1564"
+      }, {
+        "item" : "3",
+        "count" : "1564"
+      }, {
+        "item" : "4",
+        "count" : "1564"
+      }, {
+        "item" : "5",
+        "count" : "1564"
+      }, {
+        "item" : "6",
+        "count" : "1564"
+      }, {
+        "item" : "7",
+        "count" : "1564"
+      }, {
+        "item" : "8",
+        "count" : "1564"
+      }, {
+        "item" : "12",
+        "count" : "1496"
+      } ],
+      "smallest" : "1",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 437047027,
+    "name" : "Month Name",
+    "dataTypeName" : "text",
+    "description" : "Calendar Month Name",
+    "fieldName" : "month_name",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308607,
+    "width" : 157,
+    "cachedContents" : {
+      "largest" : "September",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "September",
+        "count" : "1564"
+      }, {
+        "item" : "August",
+        "count" : "1564"
+      }, {
+        "item" : "April",
+        "count" : "1564"
+      }, {
+        "item" : "February",
+        "count" : "1564"
+      }, {
+        "item" : "January",
+        "count" : "1564"
+      }, {
+        "item" : "July",
+        "count" : "1564"
+      }, {
+        "item" : "June",
+        "count" : "1564"
+      }, {
+        "item" : "March",
+        "count" : "1564"
+      }, {
+        "item" : "May",
+        "count" : "1564"
+      }, {
+        "item" : "November",
+        "count" : "1564"
+      }, {
+        "item" : "October",
+        "count" : "1564"
+      }, {
+        "item" : "December",
+        "count" : "1496"
+      } ],
+      "smallest" : "April",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 437047028,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Combination of calendar month and year, formatted as MM/YYYY.",
+    "fieldName" : "date",
+    "position" : 6,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 51308608,
+    "width" : 117,
+    "cachedContents" : {
+      "largest" : "2026-11-01T00:00:00.000",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2004-02-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-03-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-04-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-05-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-06-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-07-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-08-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-09-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-10-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-11-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-12-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-01-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-02-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-03-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-04-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-05-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-06-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-07-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2005-08-01T00:00:00.000",
+        "count" : "68"
+      }, {
+        "item" : "2004-01-01T00:00:00.000",
+        "count" : "68"
+      } ],
+      "smallest" : "2004-01-01T00:00:00.000",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "view" : "date_my",
+      "align" : "left"
+    }
+  }, {
+    "id" : 437047029,
+    "name" : "County Code",
+    "dataTypeName" : "text",
+    "description" : "There are 67 counties in Pennsylvania. They're numbered 01 thru 67, and 00 identifies the statewide total.",
+    "fieldName" : "county_cd",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308609,
+    "width" : 154,
+    "cachedContents" : {
+      "largest" : "67",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "01",
+        "count" : "275"
+      }, {
+        "item" : "02",
+        "count" : "275"
+      }, {
+        "item" : "03",
+        "count" : "275"
+      }, {
+        "item" : "04",
+        "count" : "275"
+      }, {
+        "item" : "05",
+        "count" : "275"
+      }, {
+        "item" : "06",
+        "count" : "275"
+      }, {
+        "item" : "07",
+        "count" : "275"
+      }, {
+        "item" : "08",
+        "count" : "275"
+      }, {
+        "item" : "09",
+        "count" : "275"
+      }, {
+        "item" : "10",
+        "count" : "275"
+      }, {
+        "item" : "11",
+        "count" : "275"
+      }, {
+        "item" : "12",
+        "count" : "275"
+      }, {
+        "item" : "13",
+        "count" : "275"
+      }, {
+        "item" : "14",
+        "count" : "275"
+      }, {
+        "item" : "15",
+        "count" : "275"
+      }, {
+        "item" : "16",
+        "count" : "275"
+      }, {
+        "item" : "17",
+        "count" : "275"
+      }, {
+        "item" : "18",
+        "count" : "275"
+      }, {
+        "item" : "19",
+        "count" : "275"
+      }, {
+        "item" : "00",
+        "count" : "275"
+      } ],
+      "smallest" : "00",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : { }
+  }, {
+    "id" : 437047030,
+    "name" : "FIPS County Code",
+    "dataTypeName" : "text",
+    "description" : "The Federal Information Processing Standard (FIPS) code, used by the United States government to uniquely identify counties, is provided with each entry. FIPS codes are five-digit numbers; for Pennsylvania the codes start with 42 and are completed with the three-digit county code. The County FIPS is the last three digits of the five digit FIPS and the code 000 is for statewide.",
+    "fieldName" : "county_fips",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308610,
+    "width" : 185,
+    "cachedContents" : {
+      "largest" : "133",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "001",
+        "count" : "275"
+      }, {
+        "item" : "003",
+        "count" : "275"
+      }, {
+        "item" : "005",
+        "count" : "275"
+      }, {
+        "item" : "007",
+        "count" : "275"
+      }, {
+        "item" : "009",
+        "count" : "275"
+      }, {
+        "item" : "011",
+        "count" : "275"
+      }, {
+        "item" : "013",
+        "count" : "275"
+      }, {
+        "item" : "015",
+        "count" : "275"
+      }, {
+        "item" : "017",
+        "count" : "275"
+      }, {
+        "item" : "019",
+        "count" : "275"
+      }, {
+        "item" : "021",
+        "count" : "275"
+      }, {
+        "item" : "023",
+        "count" : "275"
+      }, {
+        "item" : "025",
+        "count" : "275"
+      }, {
+        "item" : "027",
+        "count" : "275"
+      }, {
+        "item" : "029",
+        "count" : "275"
+      }, {
+        "item" : "031",
+        "count" : "275"
+      }, {
+        "item" : "033",
+        "count" : "275"
+      }, {
+        "item" : "035",
+        "count" : "275"
+      }, {
+        "item" : "037",
+        "count" : "275"
+      }, {
+        "item" : "000",
+        "count" : "275"
+      } ],
+      "smallest" : "000",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : { }
+  }, {
+    "id" : 437047031,
+    "name" : "County Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the county in Pennsylvania or \"Statewide\" for all of Pennsylvania.",
+    "fieldName" : "county_name",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308611,
+    "width" : 157,
+    "cachedContents" : {
+      "largest" : "York",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Allegheny",
+        "count" : "275"
+      }, {
+        "item" : "Armstrong",
+        "count" : "275"
+      }, {
+        "item" : "Beaver",
+        "count" : "275"
+      }, {
+        "item" : "Bedford",
+        "count" : "275"
+      }, {
+        "item" : "Berks",
+        "count" : "275"
+      }, {
+        "item" : "Blair",
+        "count" : "275"
+      }, {
+        "item" : "Bradford",
+        "count" : "275"
+      }, {
+        "item" : "Bucks",
+        "count" : "275"
+      }, {
+        "item" : "Butler",
+        "count" : "275"
+      }, {
+        "item" : "Cambria",
+        "count" : "275"
+      }, {
+        "item" : "Cameron",
+        "count" : "275"
+      }, {
+        "item" : "Carbon",
+        "count" : "275"
+      }, {
+        "item" : "Centre",
+        "count" : "275"
+      }, {
+        "item" : "Chester",
+        "count" : "275"
+      }, {
+        "item" : "Clarion",
+        "count" : "275"
+      }, {
+        "item" : "Clearfield",
+        "count" : "275"
+      }, {
+        "item" : "Clinton",
+        "count" : "275"
+      }, {
+        "item" : "Columbia",
+        "count" : "275"
+      }, {
+        "item" : "Crawford",
+        "count" : "275"
+      }, {
+        "item" : "Adams",
+        "count" : "275"
+      } ],
+      "smallest" : "Adams",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 437047032,
+    "name" : "SNAP Individuals",
+    "dataTypeName" : "number",
+    "description" : "A SNAP person is an individual who is applying for SNAP benefits and have been deemed eligible for SNAP benefits.  These numbers include adults & children. An EBT (Electronic Benefits Transfer) card is issued to the client to buy their food. They can only spend the amount that's on the card. In July 2014, duplication of persons moving from county to county was eliminated. ",
+    "fieldName" : "snap_individuals",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 51308612,
+    "width" : 190,
+    "cachedContents" : {
+      "largest" : "2032373",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5062",
+        "count" : "7"
+      }, {
+        "item" : "1611",
+        "count" : "7"
+      }, {
+        "item" : "656",
+        "count" : "7"
+      }, {
+        "item" : "539",
+        "count" : "7"
+      }, {
+        "item" : "537",
+        "count" : "7"
+      }, {
+        "item" : "6459",
+        "count" : "6"
+      }, {
+        "item" : "5986",
+        "count" : "6"
+      }, {
+        "item" : "7002",
+        "count" : "6"
+      }, {
+        "item" : "3712",
+        "count" : "6"
+      }, {
+        "item" : "3288",
+        "count" : "6"
+      }, {
+        "item" : "859",
+        "count" : "6"
+      }, {
+        "item" : "668",
+        "count" : "6"
+      }, {
+        "item" : "6104",
+        "count" : "6"
+      }, {
+        "item" : "678",
+        "count" : "6"
+      }, {
+        "item" : "549",
+        "count" : "6"
+      }, {
+        "item" : "686",
+        "count" : "6"
+      }, {
+        "item" : "3267",
+        "count" : "6"
+      }, {
+        "item" : "557",
+        "count" : "6"
+      }, {
+        "item" : "5452",
+        "count" : "6"
+      }, {
+        "item" : "675",
+        "count" : "5"
+      } ],
+      "smallest" : "326",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 437047033,
+    "name" : "SNAP Dollars",
+    "dataTypeName" : "number",
+    "description" : "Benefits issued for SNAP for a given month. These benefits are used to buy food to help low-income households. ",
+    "fieldName" : "snap_dollars",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 51308613,
+    "width" : 157,
+    "cachedContents" : {
+      "largest" : "802257680",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "319307",
+        "count" : "2"
+      }, {
+        "item" : "598376",
+        "count" : "2"
+      }, {
+        "item" : "97642",
+        "count" : "2"
+      }, {
+        "item" : "315530",
+        "count" : "2"
+      }, {
+        "item" : "498979",
+        "count" : "2"
+      }, {
+        "item" : "553296",
+        "count" : "2"
+      }, {
+        "item" : "67472",
+        "count" : "2"
+      }, {
+        "item" : "78835",
+        "count" : "2"
+      }, {
+        "item" : "191856",
+        "count" : "2"
+      }, {
+        "item" : "288321",
+        "count" : "2"
+      }, {
+        "item" : "345611",
+        "count" : "2"
+      }, {
+        "item" : "349798",
+        "count" : "2"
+      }, {
+        "item" : "506076",
+        "count" : "2"
+      }, {
+        "item" : "551648",
+        "count" : "2"
+      }, {
+        "item" : "32384",
+        "count" : "2"
+      }, {
+        "item" : "61342",
+        "count" : "2"
+      }, {
+        "item" : "70092",
+        "count" : "2"
+      }, {
+        "item" : "70432",
+        "count" : "2"
+      }, {
+        "item" : "97817",
+        "count" : "2"
+      }, {
+        "item" : "602429",
+        "count" : "2"
+      } ],
+      "smallest" : "2113",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "humane" : "false",
+      "currencyStyle" : "USD",
+      "precision" : "0",
+      "align" : "right"
+    }
+  }, {
+    "id" : 437047034,
+    "name" : "State Fiscal Year",
+    "dataTypeName" : "text",
+    "description" : "State Fiscal Year that corresponds with the Month of the data being reported. ",
+    "fieldName" : "fiscal_year",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 51308614,
+    "width" : 169,
+    "cachedContents" : {
+      "largest" : "2026-2027",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2025-2026",
+        "count" : "816"
+      }, {
+        "item" : "2004-2005",
+        "count" : "816"
+      }, {
+        "item" : "2005-2006",
+        "count" : "816"
+      }, {
+        "item" : "2006-2007",
+        "count" : "816"
+      }, {
+        "item" : "2007-2008",
+        "count" : "816"
+      }, {
+        "item" : "2008-2009",
+        "count" : "816"
+      }, {
+        "item" : "2009-2010",
+        "count" : "816"
+      }, {
+        "item" : "2010-2011",
+        "count" : "816"
+      }, {
+        "item" : "2011-2012",
+        "count" : "816"
+      }, {
+        "item" : "2012-2013",
+        "count" : "816"
+      }, {
+        "item" : "2013-2014",
+        "count" : "816"
+      }, {
+        "item" : "2014-2015",
+        "count" : "816"
+      }, {
+        "item" : "2015-2016",
+        "count" : "816"
+      }, {
+        "item" : "2016-2017",
+        "count" : "816"
+      }, {
+        "item" : "2017-2018",
+        "count" : "816"
+      }, {
+        "item" : "2018-2019",
+        "count" : "816"
+      }, {
+        "item" : "2019-2020",
+        "count" : "816"
+      }, {
+        "item" : "2020-2021",
+        "count" : "816"
+      }, {
+        "item" : "2021-2022",
+        "count" : "816"
+      }, {
+        "item" : "2022-2023",
+        "count" : "816"
+      } ],
+      "smallest" : "2003-2004",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 437047043,
+    "name" : "Latitude",
+    "dataTypeName" : "text",
+    "description" : "Latitude generic point for each county.",
+    "fieldName" : "latitude",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 90358560,
+    "cachedContents" : {
+      "largest" : "41.994138",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "39.854804",
+        "count" : "275"
+      }, {
+        "item" : "39.872096",
+        "count" : "275"
+      }, {
+        "item" : "39.916579",
+        "count" : "275"
+      }, {
+        "item" : "39.919448",
+        "count" : "275"
+      }, {
+        "item" : "39.921925",
+        "count" : "275"
+      }, {
+        "item" : "39.924875",
+        "count" : "275"
+      }, {
+        "item" : "39.927862",
+        "count" : "275"
+      }, {
+        "item" : "39.971463",
+        "count" : "275"
+      }, {
+        "item" : "39.974871",
+        "count" : "275"
+      }, {
+        "item" : "40.004444",
+        "count" : "275"
+      }, {
+        "item" : "40.007375",
+        "count" : "275"
+      }, {
+        "item" : "40.045908",
+        "count" : "275"
+      }, {
+        "item" : "40.167598",
+        "count" : "275"
+      }, {
+        "item" : "40.191097",
+        "count" : "275"
+      }, {
+        "item" : "40.209899",
+        "count" : "275"
+      }, {
+        "item" : "40.310315",
+        "count" : "275"
+      }, {
+        "item" : "40.335011",
+        "count" : "275"
+      }, {
+        "item" : "40.367597",
+        "count" : "275"
+      }, {
+        "item" : "40.404153",
+        "count" : "275"
+      }, {
+        "item" : "39.346129",
+        "count" : "275"
+      } ],
+      "smallest" : "39.346129",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : { }
+  }, {
+    "id" : 437047044,
+    "name" : "Longitude",
+    "dataTypeName" : "text",
+    "description" : "Longitude generic point for each county.",
+    "fieldName" : "longitude",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 90358561,
+    "cachedContents" : {
+      "largest" : "-80.351074",
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-75.112912",
+        "count" : "275"
+      }, {
+        "item" : "-75.140236",
+        "count" : "275"
+      }, {
+        "item" : "-75.167756",
+        "count" : "275"
+      }, {
+        "item" : "-75.305154",
+        "count" : "275"
+      }, {
+        "item" : "-75.312637",
+        "count" : "275"
+      }, {
+        "item" : "-75.340836",
+        "count" : "275"
+      }, {
+        "item" : "-75.372520",
+        "count" : "275"
+      }, {
+        "item" : "-75.406277",
+        "count" : "275"
+      }, {
+        "item" : "-75.600995",
+        "count" : "275"
+      }, {
+        "item" : "-75.612183",
+        "count" : "275"
+      }, {
+        "item" : "-75.711070",
+        "count" : "275"
+      }, {
+        "item" : "-75.756265",
+        "count" : "275"
+      }, {
+        "item" : "-75.802503",
+        "count" : "275"
+      }, {
+        "item" : "-75.930773",
+        "count" : "275"
+      }, {
+        "item" : "-75.991996",
+        "count" : "275"
+      }, {
+        "item" : "-76.018130",
+        "count" : "275"
+      }, {
+        "item" : "-76.223324",
+        "count" : "275"
+      }, {
+        "item" : "-76.251388",
+        "count" : "275"
+      }, {
+        "item" : "-76.410022",
+        "count" : "275"
+      }, {
+        "item" : "-75.032709",
+        "count" : "275"
+      } ],
+      "smallest" : "-75.032709",
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : { }
+  }, {
+    "id" : 437047042,
+    "name" : "Georeferenced Latitude & Longitude",
+    "dataTypeName" : "point",
+    "description" : "Georeferenced column as a point used for creating visuals such as maps. A generic point for each county is supplied so a map can be created.",
+    "fieldName" : "geocoded_column_1",
+    "position" : 15,
+    "renderTypeName" : "point",
+    "tableColumnId" : 90358559,
+    "cachedContents" : {
+      "non_null" : "18700",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -75.612183, 41.439101 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -78.349077, 40.48555 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.257881, 41.773338 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.982766, 40.416105 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.260094, 41.302378 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -79.473169, 40.815095 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -78.57122, 41.810371 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.930773, 40.419396 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.514792, 41.448099 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.312637, 40.754595 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -79.031002, 39.971463 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.113211, 41.685469 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.01813, 41.518925 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.223324, 40.707512 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.140236, 40.004444 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.340836, 41.060918 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.032709, 41.332572 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.37252, 40.209899 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.251388, 40.045908 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.251801, 40.191097 ],
+          "type" : "Point"
+        },
+        "count" : "275"
+      } ],
+      "count" : "18700",
+      "cardinality" : "18700"
+    },
+    "format" : { }
+  }, {
+    "id" : 437047045,
+    "name" : "Pennsylvania County Boundaries",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_nmsq_hqvv",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90358562,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_nmsq-hqvv",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 437047046,
+    "name" : "Pa Senatorial Districts (2017-01)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_d3gw_znnf",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90358563,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_d3gw-znnf",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 437047047,
+    "name" : "Municipality Boundary",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_amqz_jbr4",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90358564,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_amqz-jbr4",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 437047048,
+    "name" : "Pa House Districts (2017-01)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_r6rf_p9et",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90358565,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_r6rf-p9et",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 437047049,
+    "name" : "Pa School Districts (2017)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_rayf_jjgk",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 90358566,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_rayf-jjgk",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      }, {
+        "columnFieldName" : "county_cd",
+        "ascending" : true
+      } ]
+    },
+    "custom_fields" : {
+      "Data Management" : {
+        "Update Frequency" : "Monthly",
+        "Business Owner" : "Department of Human Services (DHS)"
+      }
+    },
+    "rowLabel" : "SNAP enrollment by month by county",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "6jh9-ydjy",
+    "displayName" : "Jere Matthews",
+    "profileImageUrlLarge" : "/api/users/6jh9-ydjy/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/6jh9-ydjy/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/6jh9-ydjy/profile_images/TINY",
+    "screenName" : "Jere Matthews",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 437047028,
+        "type" : "column"
+      }
+    }, {
+      "ascending" : true,
+      "expression" : {
+        "columnId" : 437047029,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "6jh9-ydjy",
+    "displayName" : "Jere Matthews",
+    "profileImageUrlLarge" : "/api/users/6jh9-ydjy/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/6jh9-ydjy/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/6jh9-ydjy/profile_images/TINY",
+    "screenName" : "Jere Matthews",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "nutrition", "snap", "human", "service", "federal", "individual", "dollar", "assistance", "food", "stamps", "dhs" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
